@@ -10,3 +10,16 @@ SELECT * FROM table
 ```
 SELECT col1, col2, col3 FROM table1
 ```
+
+### 03. SQL Aliases
+
+__Alias Column Syntax__
+
+```
+SELECT column_name AS alias_name FROM table_name
+```
+__Alias Table Syntax__
+
+```
+SELECT column_name(s) FROM table_name AS alias_name
+```
