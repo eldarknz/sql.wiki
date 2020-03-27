@@ -13,12 +13,12 @@ SELECT col1, col2, col3 FROM table1
 
 ### 03. SQL Aliases
 
-__Alias Column Syntax__
+_Alias Column Syntax_
 
 ```
 SELECT column_name AS alias_name FROM table_name
 ```
-__Alias Table Syntax__
+_Alias Table Syntax_
 
 ```
 SELECT column_name(s) FROM table_name AS alias_name
