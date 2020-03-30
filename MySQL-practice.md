@@ -38,3 +38,39 @@ $ docker exec -it some-mysql mysql -uroot -p.
 
 
 ## Creation of bases and tables
+
+### Database deletion
+
+```
+DROP DATABASE [IF EXISTS] db_name
+```
+
+>If you try to drop a database that does not exist, MySQL will issue an error.
+>
+>To prevent an error from occurring if you delete a database that does not exist, you can use the IF EXISTS
+>
+>option. In this case, MySQL terminates the statement without issuing any error.
+
+### Database creation
+
+```
+CREATE DATABASE [IF NOT EXISTS] db_name
+```
+
+>First, specify the database_name following the CREATE DATABASE clause. The database name must be unique within
+>
+>the MySQL server instance. If you try to create a database with a name that already exists, MySQL issues an 
+>
+>error.
+>
+>
+>Second, to avoid an error in case you accidentally create a database that already exists, you can specify the 
+>
+>IF NOT EXISTS option. In this case, MySQL does not issue an error but terminates the CREATE DATABASE statement 
+>
+>instead.
+>
+>
+>Third, specify the character set and collation for the new database at creation time. If you omit the CHARACTER 
+>
+>SET and COLLATE clauses, MySQL uses the default character set and collation for the new database.
