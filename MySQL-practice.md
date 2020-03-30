@@ -31,7 +31,7 @@ $ docker run --name some-mysql -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:tag
 Then you need to go to the containerized server.
 
 ```bash
-docker exec -it some-mysql mysql -uroot -p.
+$ docker exec -it some-mysql mysql -uroot -p.
 ```
 
 > Where сonnect to MySQL server from the command line as root.
